@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ascend Training Port"
+  short_description: "Port CUDA training to Ascend NPUs"
+  default_prompt: "Use $ascend-training-port to convert this CUDA/NVIDIA training or evaluation workflow to stable Ascend NPU launch scripts while preserving the experiment."
